@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gsoc-finder-v4';
+const CACHE_NAME = 'gsoc-finder-20261205071131';
 const CRITICAL_ASSETS = [
   './',
   'index.html',
